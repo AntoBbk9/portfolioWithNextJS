@@ -69,7 +69,7 @@ export default function About() {
         <div>
           <div className="experience-title">
             <h3>{isEnglish ? "Front-End Developer" : "Développeuse Front-End"}</h3>
-            <span>Jan 2025 – Sep 2025</span>
+            <span>Jan 2025 – Dec 2026</span>
           </div>
           <p className="experience-company">BML Business Center</p>
           <ul className="experience-list">
