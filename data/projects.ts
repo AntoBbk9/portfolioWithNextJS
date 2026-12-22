@@ -1,6 +1,20 @@
 export const projects = [
+
   {
     id: 1,
+    image: "/set-of-flutes.png",
+    titre: "Set of Flutes Kinshasa / Site web officiel",
+    description:
+      "Conception et développement du site web officiel de Set of Flutes Kinshasa, un collectif musical mettant en valeur la flûte traversière et le patrimoine musical congolais. Le site présente l'orchestre, son histoire, ses projets artistiques, ses événements, sa galerie multimédia et ses partenaires. Il permet également de renforcer la visibilité internationale du collectif, de promouvoir ses activités et de faciliter les prises de contact. Le projet comprend une attention particulière au responsive design, à l'expérience utilisateur et au référencement naturel (SEO).",
+    annee: "2026",
+    role: "Développeuse Web",
+    lienDuSite: "https://www.setoffluteskin.com/",
+    demoUrl: "https://github.com/AntoBbk9/set-of-flutes-kinshasa",
+    type: "developpement",
+  },
+
+  {
+    id: 2,
     image: "/bml-ERP.png",
     titre: "BML ERP / Gestion des ressources humaines",
     description:
@@ -11,7 +25,7 @@ export const projects = [
     type: "developpement",
   },
   {
-    id: 2,
+    id: 3,
     image: "/lumus-health.png",
     titre: "LUMUS HEALTH / Gestion hospitalière",
     description:
@@ -22,7 +36,7 @@ export const projects = [
     type: "developpement",
   },
   {
-    id: 3,
+    id: 4,
     image: "/teacher.png",
     titre: "StudyBoard / Portail Teacher",
     description:
@@ -33,7 +47,7 @@ export const projects = [
     type: "developpement",
   },
   {
-    id: 4,
+    id: 5,
     image: "/student.png",
     titre: "StudyBoard / Portail Student",
     description:
@@ -44,7 +58,7 @@ export const projects = [
     type: "developpement",
   },
   {
-    id: 5,
+    id: 6,
     image: "/parent.png",
     titre: "StudyBoard / Portail Parent",
     description:
@@ -55,7 +69,7 @@ export const projects = [
     type: "developpement",
   },
   {
-    id: 6,
+    id: 7,
     image: "/mrhe.png",
     titre: "MRHE / Ministère de la Ressource Hydraulique et de l'Électricité",
     description:
@@ -66,7 +80,7 @@ export const projects = [
     type: "developpement",
   },
    {
-    id: 7,
+    id: 8,
     image: "/brcivil.png",
     titre: "Projet chef d'oeuvre / BR Civil",
     description:
@@ -78,7 +92,7 @@ export const projects = [
     type: "developpement",
   },
    {
-    id: 8,
+    id: 9,
     image: "/brcivil.png",
     titre: "Projet chef d'oeuvre / BR Civil",
     description:
@@ -89,7 +103,7 @@ export const projects = [
     type: "design",
   },
    {
-    id: 9,
+    id: 10,
     image: "/kapita.png",
     titre: "Kapita Production",
     description:
@@ -100,7 +114,7 @@ export const projects = [
     type: "design",
   },
   {
-    id: 10,
+    id: 11,
     image: "/kapita.png",
     titre: "Kapita Production",
     description:
