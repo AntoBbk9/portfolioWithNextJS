@@ -9,7 +9,7 @@ export const projects = [
     annee: "2026",
     role: "Développeuse Web",
     lienDuSite: "https://www.setoffluteskin.com/",
-    demoUrl: "https://github.com/AntoBbk9/set-of-flutes-kinshasa",
+    demoUrl: "https://github.com/AntoBbk9/set-of-flutes-kinshasa.git",
     type: "developpement",
   },
 
